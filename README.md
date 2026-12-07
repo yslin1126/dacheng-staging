@@ -2,6 +2,8 @@
 
 Public staging pages for FS-20261202-002 pieces 02, 05, 09, 10, 13, 14, 17, 18, 19 and 20.
 
+Source: Feishu attempt-05 document revision 73 (last edited 2026-12-07 15:29 Asia/Shanghai, UTC+8). These ten pieces are unchanged from revision 17.
+
 Open these on the office PC, copy the text, and download the images. This is not a published LinkedIn post.
 
 No credentials are stored in this repository.
