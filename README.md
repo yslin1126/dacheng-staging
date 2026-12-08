@@ -1,8 +1,8 @@
 # Taizhou Dacheng LinkedIn staging (temporary)
 
-Public staging pages for FS-20261202-002 pieces 02, 05, 09, 10, 13, 14, 17, 18, 19 and 20.
+Public staging pages for all FS-20261202-002 pieces 02–20 (19 pieces).
 
-Source: Feishu attempt-05 document revision 73 (last edited 2026-12-07 15:29 Asia/Shanghai, UTC+8). These ten pieces are unchanged from revision 17.
+Source: Feishu attempt-05 document revision 73 (last edited 2026-12-07 15:29 Asia/Shanghai, UTC+8; re-checked 2026-12-08 09:45 Asia/Shanghai, still revision 73). On 2026-12-08 ops released every piece 02–20, including the previously paused 03, 04, 06, 07, 08, 11, 12, 15 and 16. Each piece page has copy boxes for the title, share text, SEO title/description (articles) and image captions, plus the body and image downloads.
 
 Open these on the office PC, copy the text, and download the images. This is not a published LinkedIn post.
 
@@ -12,7 +12,7 @@ No credentials are stored in this repository.
 
 - Index (Vercel, preferred): https://dacheng-phi.vercel.app/dacheng/
 - Same production alias: https://dacheng-zbot-geo.vercel.app/dacheng/
-- Pieces: https://dacheng-phi.vercel.app/dacheng/02 (and 05, 09, 10, 13, 14, 17, 18, 19, 20)
+- Pieces: https://dacheng-phi.vercel.app/dacheng/02 through /20
 - Backup on GitHub Pages: https://yslin1126.github.io/dacheng-staging/dacheng/
 
 Vercel project: `dacheng` on team `zbot-geo`. Git repo: this repository, production branch `main`.
