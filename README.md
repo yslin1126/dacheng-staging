@@ -21,3 +21,11 @@ Vercel project: `dacheng` on team `zbot-geo`. Git repo: this repository, product
 
 1. Delete the Vercel project `dacheng` on the `zbot-geo` team (https://vercel.com/zbot-geo/dacheng — Project Settings → General → Delete Project, or `vercel project rm dacheng --scope zbot-geo`).
 2. Delete this GitHub repository, or just disable GitHub Pages: `gh repo delete yslin1126/dacheng-staging --yes`.
+
+## Copy full body (articles)
+
+Each article page (02, 04, 05, 06, 07, 09, 11, 12, 13, 14, 16, 18, 19) has a big **Copy full body (rich text)** button at the top. It copies the body from `body.html` (italic byline through the end, including the Taizhou Dacheng link, without the body image) as both text/html and text/plain.
+
+Each of those articles also has a body-only page, e.g. https://dacheng-phi.vercel.app/dacheng/02/body/ . It holds only the body, so Ctrl+A then Ctrl+C copies just the body.
+
+Posts (03, 08, 10, 15, 17, 20) are unchanged.
